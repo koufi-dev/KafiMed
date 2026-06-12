@@ -1,5 +1,5 @@
 # 💫 About Me:
-Front-End Developer with over 4 years of experience in designing and building modern, responsive, and user-focused web applications. I specialize in HTML, CSS, JavaScript, React, and TypeScript, with a strong focus on clean code, performance, and maintainability. I enjoy turning ideas and designs into functional, interactive interfaces while following best practices and modern web standards. I’m always open to collaboration on interesting projects, love learning from other developers, and improving user experience.<br><br>Outside of coding, I’m a big fan of cats 🐱.
+Full-Stack Developer with 7+ years of experience building modern web and desktop applications. Skilled in HTML, CSS, JavaScript, React, SQL, and Electron. Passionate about creating scalable, user-friendly software with clean architecture and efficient workflows. Experienced in developing SaaS solutions, business management systems, and cross-platform desktop applications from concept to deployment..
 
 
 ## 🌐 Socials:
