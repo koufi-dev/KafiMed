@@ -1,5 +1,5 @@
 # 💫 About Me:
-Full-Stack Developer with 7+ years of experience building modern web and desktop applications. Skilled in HTML, CSS, JavaScript, React, SQL, and Electron. Passionate about creating scalable, user-friendly software with clean architecture and efficient workflows. Experienced in developing SaaS solutions, business management systems, and cross-platform desktop applications from concept to deployment..
+Full-Stack Developer with 7+ years of experience building modern web and desktop applications. Skilled in HTML, CSS, JavaScript, TypeScript, React, SQL, and Electron. Passionate about creating scalable, user-friendly software with clean architecture and efficient workflows. Experienced in developing SaaS solutions, business management systems, and cross-platform desktop applications from concept to deployment..
 
 
 ## 🌐 Socials:
