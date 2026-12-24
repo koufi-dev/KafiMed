@@ -1,57 +1,37 @@
-# Hey, I'm Mohamed 👋
+# KafiMed
 
-### Software Developer | Building Business Applications
+**Practical software for better clinic operations.**
 
-I'm a software developer from Algeria interested in building practical software that solves real-world problems.
+KafiMed is a software product initiative focused on building useful, approachable tools for healthcare practices.
 
-My main interests include:
-- Web and desktop application development.
-- Business management software.
-- Database design and application architecture.
-- Clean, maintainable and user-friendly software.
+## Current product
 
-### 🚀 Currently Working On
+### KafiMed Dental
 
-**KafiMed Dental**
+A dental clinic management application in development.
 
-A dental clinic management application designed to simplify daily clinic operations.
-
-The project focuses on:
-- Patient management
+The product direction includes:
+- Patient and treatment records
 - Appointment scheduling
-- Financial management
+- Payments and financial tracking
 - Inventory management
-- Offline-first functionality and data synchronization
+- A Windows desktop workflow designed for daily clinic use
 
-*Currently in development.*
+Development priorities include reliability, privacy, usability, and workflows that can continue during internet interruptions.
 
-### 🛠️ Technologies
+**Status:** In development. The product scope and implementation may evolve as requirements are validated.
 
-**Currently using and developing:**
-- JavaScript
-- HTML5
-- CSS3
-- Git & GitHub
+## Project links
 
-**Expanding my knowledge:**
-- TypeScript
-- React
-- Electron
-- SQL
-- Supabase
+- [KafiMed Dental case study](https://github.com/koufi-dev/KafiMed-Dental)
 
-### 🎯 Current Goals
+## Product principles
 
-- Improve my software engineering fundamentals.
-- Build and document real-world applications.
-- Learn better software architecture and database design.
-- Develop reliable desktop and web applications.
+- Solve real workflow problems before adding complexity.
+- Protect patient and clinic data.
+- Document technical decisions and limitations.
+- Clearly distinguish implemented features from planned work.
 
-### 🌐 Connect With Me
+## Privacy
 
-- LinkedIn: [https://www.linkedin.com/in/koufi-dev/]
-- Instagram: [https://www.instagram.com/none_koufi/]
-
----
-
-*Building, learning, and improving one project at a time.*
+This repository contains public product information only. Do not publish patient records, clinic data, credentials, API keys, private certificates, or production configuration here.
