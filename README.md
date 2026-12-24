@@ -49,9 +49,8 @@ The project focuses on:
 
 ### 🌐 Connect With Me
 
-- LinkedIn: [Your LinkedIn URL]
-- Instagram: [Your Instagram URL]
-- GitHub: [Your GitHub profile]
+- LinkedIn: [https://www.linkedin.com/in/koufi-dev/]
+- Instagram: [https://www.instagram.com/none_koufi/]
 
 ---
 
